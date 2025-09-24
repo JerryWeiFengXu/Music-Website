@@ -1,0 +1,359 @@
+<html>
+    <head>
+    
+        <link rel="stylesheet" href="style.css">
+    
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+     
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+     </head>
+    <body>
+        
+
+        <nav class="navbar sticky-top navbar navbar-expand-lg navbar navbar-dark bg-dark">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">Music Theory Website</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Topics
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="noteLength.html">Note Length</a></li>
+                      <li><a class="dropdown-item" href="noteName.html">Note Name</a></li>
+                      <li><a class="dropdown-item" href="chord.html">Chord</a></li>
+                      <li><a class="dropdown-item" href="clickTest.html">Piano Tile</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+
+        <br>
+
+        <h1 class = "display-4">Note length</h1>
+
+    
+
+        <br> 
+        
+            <p> Music is like time, we need a measurement to know how long it is. For time, it is second, minute, hour. </p>
+            <p> For music, it is <strong> beat</strong>. </p>
+            <p> For example, if a song is 60 seconds long, and a beat sounds every second, then this song is 60 beats long</p>
+            <p> Now, we have a clearer understanding about the length of the song</p>
+            <br><br>
+            <p> When listening to a song, we hear long sound and short sound. We call these sound as <strong> notes</strong>. </p>
+            <p> We create long note by giving more beats to them and the opposite for short note. </p>
+            <p> Eventually, we start to give names and images to notes with different amount of beats.</p>
+            <br><br>
+
+            <p class = "display-6"> Let's see and listen to different notes out there!</p>
+
+        
+        
+
+        <section id = "Whol" class = "bg-light mt-5"> 
+
+        <div class="container-lg">
+            <div class = "text-center">
+                <h2> Different notes out there</h2>
+
+            </div>
+            
+            <div class="row my-5 align-items-center justify-content-center">
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Whole Note</h4>
+                           
+                            <img id = "whole" style = "width:200px; height:125px" src = "https://codehs.com/uploads/5441f744884b28e1a55ca4ed4514a85d"> </img>
+                            <br><br><br><br>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block">This is a whole note. It just looks like a hollow oval. It sounds for four beats.</p>
+                            
+                             <button id = "wholeNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Half Note</h4>
+                           
+                            <img id = "half" style = "width:110px; height:200px" src = "https://codehs.com/uploads/dd0eeb9a2d35d72309e899320673f2ae"> </img>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block">This is a half note. It is a hollow note + a stick. It sounds for two beats</p>
+                        
+                             <button id = "halfNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+            
+
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Quarter Note</h4>
+                           
+                            <img id = "quarter" style = "height:200px; width:150px" src = "https://codehs.com/uploads/81e7f6f07756ab1be6dee9a0e6ebe662"> </img>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block">This filled note with a steam is called quarter note. It sounds for one beat.</p>
+                        
+                             <button id = "quarterNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Eighth Note</h4>
+                           
+                            <img id = "eighth" style = "height:160px; width:160px" src = "https://codehs.com/uploads/daa38956708ff15dd8cdd3612c1229e8"> </img>
+                            <br><br>
+                            <p style = "font-size:21px" class="card-text mx-5 text-muted d-none d-lg-block">This note that looks like a quarter note but with a tail is called eighth note on the top of the stick, and it sounds for 1/2 beat.</p>
+                        
+                             <button id = "eighthNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            
+
+
+        </div>
+
+        </section>
+
+        <p> As the number of tails on the note increases by 1, the length is divided by half. </p>
+        <br>
+        <p> Hence, if 1 tail = eighth note = 1/2 beat: </p>
+    <ul>
+        <li id = "tail2">  2 tails = sixteenth note = 1/4 beat </li>
+        <li id = "tail3">  3 tails = thirtytwoth note = 1/8 beat</p></li>
+    </ul>
+    <br><br><br>
+        <h3> But what about other note length like 3 beats or 1.5 beats? What should we do then? </h3>
+        <br>
+        <p> We can do this by adding a dot on the right of the note. The dot makes the note 1.5 times of its original length.</p>
+        <p> Here's how the notes above will be affected:</p>
+
+
+    <section class = "bg-light mt-5"> 
+
+        <div class="container-lg">
+            <div class = "text-center">
+                <h2> Notes with dot beside</h2>
+
+            </div>
+            
+            <div class="row my-5 align-items-center justify-content-center">
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Dotted Whole Note</h4>
+                           
+                            <img id = "dottedWhole" style = "width:200px; height:125px" src = "https://codehs.com/uploads/8e55764b35630cf0ff44feb007b06af8"> </img>
+                            <br><br><br><br>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block" >Length: 4 + 2 = 6 beats</p>
+                            
+                             <button id = "wholeNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Dotted half note</h4>
+                           
+                            <img id = "dottedHalf" style = "width:120px; height:190px" src = "https://codehs.com/uploads/2284a29cc41672596ab26313c6aa49bb"> </img>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block">Length: 2 + 1 = 3 beats</p>
+                        
+                             <button id = "halfNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+            
+
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Dotted quarter note</h4>
+                           
+                            <img id = "dottedQuarter" style = "height:200px; width:150px" src = "https://codehs.com/uploads/9b2a93d4d7e79d27946685f33b5a416c"> </img>
+                            <p class="card-text mx-5 text-muted d-none d-lg-block">Length: 1 + 0.5 = 1.5 beats</p>
+                        
+                             <button id = "quarterNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <div class="col-8 col-lg-4 col-xl-3">
+                    <div class="card" border-0>
+                        <div class="card-body text-center py-4">
+                            <h4 class = "card-title"> Dotted eighth note</h4>
+                           
+                            <img id = "eighth" style = "height:180px; width:140px" src = "https://codehs.com/uploads/b2d2befdd65332a78ce48a4a32cde5cd"> </img>
+                            <br><br>
+                            <p style = "font-size:21px" class="card-text mx-5 text-muted d-none d-lg-block">Length: 0.5 + 0.25 = 0.75 beat</p>
+                        
+                             <button id = "eighthNote" class="btn btn-outline-primary btn-lg mt-3">Hear</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            
+
+
+        </div>
+
+        </section>
+
+
+
+        <section class = "bg-light mt-5"> 
+
+            <div class="container-lg">
+                <div class = "text-center">
+                    <h4> Connected eighth note</h4>
+    
+                </div>
+                
+                <div class="row my-5 align-items-center justify-content-center">
+                    <div class="col-20 col-lg-20 col-xl-20>
+                        <div class = "card" border-0>
+                            <div class="card-body text-center py-4">
+                               
+                                <img id = "dottedWhole" style = "width:300px; height:150px" src = "photo/connect.jpg"> </img>
+                                <br><br><br><br>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+    
+    
+    
+                    
+                
+
+    
+            </div>
+    
+            </section>
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        
+        
+        <script>
+        
+        
+        var dotCount = 0;
+        
+        var wholeCount = 0;
+        
+        var halfCount = 0;
+        
+        var quarterCount = 0;
+        
+        var eighthCount = 0;
+        
+        var connectCount = 0;
+
+        var halfNoteAudio = new Audio("https://codehs.com/uploads/d565a2fbd7e61df20b53eb17ba541cbe");
+
+        var wholeNoteAudio = new Audio("https://codehs.com/uploads/c16a44d195e2f57f746b6295a799775a");
+
+        var quarterNoteAudio = new Audio("https://codehs.com/uploads/208f083a53667872ea8f5b5b97e5e484");
+
+        var eighthNoteAudio = new Audio("https://codehs.com/uploads/1a8b770e27fd0b2be2c8ddb9a61e1cab");
+
+        
+        
+        $("#dotPicture").css("display", "none");
+        
+        $("#dot").click(function() {
+            dotCount = dotCount + 1;
+            if (dotCount % 2 != 0) {
+                 $("#dotPicture").show("slow");
+            } else {
+                 $("#dotPicture").hide("slow");
+            }
+           
+        })
+        
+        
+        
+        $("#connect").css("display", "none");
+        
+        $("#con").click(function(){
+            connectCount = connectCount + 1;
+            if (connectCount % 2 != 0) {
+                $("#connect").show("slow");
+            } else {
+                 $("#connect").hide("slow");
+            }
+            
+        })
+        
+        
+
+        
+        
+
+        $("#halfNote").click(function(){
+            halfNoteAudio.play();
+           
+        });
+        
+
+        $("#wholeNote").click(function() {
+            wholeNoteAudio.play();
+        })
+
+        $("#quarterNote").click(function(){
+            quarterNoteAudio.play();
+           
+        })
+
+        $("#eighthNote").click(function() {
+            eighthNoteAudio.play();
+        })
+        
+       
+        
+        
+        
+        
+            
+        </script>
+    </body>
+</html>

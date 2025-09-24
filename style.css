@@ -1,0 +1,28 @@
+h1, h2, h3, h5, h6 {
+    margin-left: 180px;
+    margin-top:200px;
+    margin-bottom: 200px;
+}
+
+
+p{
+    margin-top: 30px;
+  margin-bottom: 30px;
+  margin-right: 180px;
+  margin-left: 180px;
+  font-size: 20px;
+}
+
+
+#Cmajor1, #dminor1, #eminor1, #Fmajor1, #Gmajor1, #aminor1, #bdiminish1, #Cmajor2, #dminor2, #eminor2, #Fmajor2, #Gmajor2, #aminor2, #bdiminish2, #Cmajor3, #dminor3, #eminor3, #Fmajor3, #Gmajor3, #aminor3, #bdiminish3 {
+    margin-left: 100px;
+}
+
+audio {
+    margin-left: 500px;
+}
+
+#tail2, #tail3, #rule1, #rule2, #rule3 {
+    font-size: 20px;
+    margin-left:180px;
+}

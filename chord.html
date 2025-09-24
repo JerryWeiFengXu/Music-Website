@@ -1,0 +1,589 @@
+<html> 
+<head>
+    <link rel="stylesheet" href="style.css">
+    
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+     
+     </head>
+<body>
+    <nav class="navbar sticky-top navbar navbar-expand-lg navbar navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Music Theory Website</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Topics
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="noteLength.html">Note Length</a></li>
+                  <li><a class="dropdown-item" href="noteName.html">Note Name</a></li>
+                  <li><a class="dropdown-item" href="chord.html">Chord</a></li>
+                  <li><a class="dropdown-item" href="clickTest.html">Piano Tile</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    
+    <h2> Chord </h2>
+    
+    
+    <br><br>
+    <p> Chord is one of the most important elements in a song as it's like the skeleton of a song. Therefore, let's learn more about it.</p>
+    
+    
+    <br><br><br>
+    
+    <p> A chord is made out of three or more than three distinctive notes. One example is this: </p>
+    
+    <button id = "triadChordOpen" style = "margin-left:180px"> Oepn image </button>
+    <br><br>
+    <img id = "triadChord" src = "https://codehs.com/uploads/a13eaa9fd8d321c388662a05d8f3fd43"> </img>
+    <p> This is a F major triad that has 3 distinctive notes F, A, C. let's hear how it sounds</p>
+    
+    
+    <svg width = "800" height = "600"> 
+    
+    <rect id = "F" x = "275" width="25" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "A" x = "316" width="25" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "C" x = "375" width="25" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    
+    
+    <rect id = "C4" width="25" x = "200" y = "300" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "200" y = "550" font-family = "Verdana" font-size = "15" fill = "black"> </text>
+    <rect id = "D4" x = "225" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "E4" x = "250" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "F4" x = "275" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "76" y = "550" font-family = "Verdana" font-size = "15" fill = "black"> </text>
+    <rect id = "G4" x = "300" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "A4" x = "325" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "B4" x = "350" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "C5" x = "375" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "400" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "425" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "450" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "475" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "500" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "525" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "550" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "575" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "600" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "625" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "650" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "675" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "700" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "725" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "215" y = "300" width="17.5" height="150" style="fill:rgb(0,0,0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "243" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "291" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "316" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "341" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "390" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "418" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "466" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "491" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "517" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "566" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "592" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "641" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "666" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "691" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    
+    </svg>
+    
+    
+    
+    
+    <button id = "demonstration"> Click to see an example</button>
+    
+    <p> Sounds positive, right? This is F major chord. Major chords are usually associated with positive and happy emotions. Now let's change some details and hear again. See if you can spot any difference: </p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <svg width = "800" height = "600"> 
+    
+    <rect id = "F2" x = "275" width="25" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "bA" x = "316" width="17.5" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "C2" x = "375" width="25" height="150" style="fill:rgb(53,255,96);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    
+    
+    <rect id = "C4_2" width="25" x = "200" y = "300" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "200" y = "550" font-family = "Verdana" font-size = "15" fill = "black"> </text>
+    <rect id = "D4_2" x = "225" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "E4_2" x = "250" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "F4sec" x = "275" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "76" y = "550" font-family = "Verdana" font-size = "15" fill = "black"> </text>
+    <rect id = "G4_2" x = "300" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "A4" x = "325" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "B4_2" x = "350" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "C5sec" x = "375" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "400" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "425" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "450" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "475" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "500" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "525" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "550" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "575" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "600" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "625" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "650" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "675" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "700" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "725" y = "300" width="25" height="300" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "215" y = "300" width="17.5" height="150" style="fill:rgb(0,0,0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "243" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "291" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect id = "bA4" x = "316" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "341" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "390" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "418" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "466" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "491" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "517" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "566" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "592" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    <rect x = "641" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "666" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <rect x = "691" y = "300" width="17.5" height="150" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    
+    
+    </svg>
+    
+    
+    
+    <button id = "ex2"> Listen to this one!</button>
+    
+    
+    <p> This time, It sounds more negative, right? This is a F minor chord. Minor chords are usually associated with sad and negative emotion.  </p>
+    
+    
+    <p> Even changing one note can lead to a huge difference! That's why music can get extremely complicate.</p>
+    
+    
+    <p> Let's look at one last example:</p> 
+    
+     <audio controls src="https://codehs.com/uploads/fc1edf8f388166e56df3515700fbe3b4"></audio>
+    
+    <p> You probably noticed the endings feel differet where the first ended completely, while the second one doesn't feel complete. This is because there is a B flat in the second ending. Although both chords are C chord, this extra note creates a different feeling.</p>
+    <h3> Which is also why there can be a lot of variety within a song.</h3>
+    <br><br>
+    <h1> Chord Progression</h1>
+    
+    <p> In a lot of songs, we use multiple chords and loop them to write a complete song. This is called a chord progression. </p>
+    <br>
+    <p> We can either use note name or roman numerals to indicate different chords. It can get very complicated to explain everything about chord progression, so let's just try make a song to get a general feeling.</p>
+    <br><br>
+    <p> The three tracks below are the melodies for three very popular songs. Let's put the chord on the melody so that it sounds better. A metronome and the instruction is also provided.</p>
+    <br><br>
+    <h2> Silent Night:</h2>
+    <br>
+    <audio controls src="https://codehs.com/uploads/054ed1502e7265287bbd10f936ddf8b8"></audio>
+    <br>
+    <p> Click on the button that corresponds to the chords every three clicks of the metronome (4 bars of metronome are given before the song starts)</p>
+
+    <p> Chords: C(I)x4, G(V)x2, C(I)x2, F(IV)x2, C(I)x2, F(IV)x2, C(I)x2, G(V)x2, a(vi)x1, C(I)x1, C(I)x1, G(V)x1, C(I)x2 </p>
+    <br>
+    
+    <button id = "Cmajor1"> <br> &nbsp &nbsp &nbsp C &nbsp &nbsp &nbsp<br> <br> I </button>
+   
+    <button id = "dminor1"> <br> &nbsp &nbsp &nbsp d &nbsp &nbsp &nbsp<br> <br> ii </button>
+    
+    <button id = "eminor1"> <br> &nbsp &nbsp &nbsp e &nbsp &nbsp &nbsp<br> <br> iii </button>
+   
+    <button id = "Fmajor1"> <br> &nbsp &nbsp &nbsp F &nbsp &nbsp &nbsp<br> <br> IV </button>
+    
+    <button id = "Gmajor1"> <br> &nbsp &nbsp &nbsp G &nbsp &nbsp &nbsp<br> <br> V </button>
+    
+    <button id = "aminor1"> <br> &nbsp &nbsp &nbsp a &nbsp &nbsp &nbsp<br> <br> vi </button>
+    
+    <button id = "bdiminish1"> <br> &nbsp &nbsp &nbsp b˚ &nbsp &nbsp &nbsp <br> <br> vii˚ </button>
+    
+    <br><br><br><br><br><br>
+    <h2> Love Story:</h2>
+    <audio controls src="https://codehs.com/uploads/220052aaf56a9cb092c8025c6bae5826"></audio>
+    <br>
+    <p> Click on the button that corresponds to the chords every two clicks of the metronome(2 bars of metronome are given before the song starts)</p>
+
+    <p> Chords: C(I)x4, G(V)x4, a(vi)x4, F(IV)x2, G(V)x1, C(I)x1 </p>
+    
+    <br>
+    
+    <button id = "Cmajor2"> <br> &nbsp &nbsp &nbsp C &nbsp &nbsp &nbsp<br> <br> I </button>
+   
+    <button id = "dminor2"> <br> &nbsp &nbsp &nbsp d &nbsp &nbsp &nbsp<br> <br> ii </button>
+    
+    <button id = "eminor2"> <br> &nbsp &nbsp &nbsp e &nbsp &nbsp &nbsp<br> <br> iii </button>
+   
+    <button id = "Fmajor2"> <br> &nbsp &nbsp &nbsp F &nbsp &nbsp &nbsp<br> <br> IV </button>
+    
+    <button id = "Gmajor2"> <br> &nbsp &nbsp &nbsp G &nbsp &nbsp &nbsp<br> <br> V </button>
+    
+    <button id = "aminor2"> <br> &nbsp &nbsp &nbsp a &nbsp &nbsp &nbsp<br> <br> vi </button>
+    
+    <button id = "bdiminish2"> <br> &nbsp &nbsp &nbsp b˚ &nbsp &nbsp &nbsp <br> <br> vii˚ </button>
+
+    <br><br><br><br><br><br>
+    
+    <h2> Love Yourself:</h2>
+    <audio controls src="https://codehs.com/uploads/9aa1909d0303eaaadb89cc70f60099b8"></audio>
+    <br>
+    <p> Click on the button that corresponds to the chords every two clicks of the metronome(2 bars of metronome are given before the song starts)</p>
+
+    <p> Chords: a(iv)x1, F(IV)x1, C(I)x2, a(iv)x1, F(IV)x1, C(I)x2, a(iv)x1, F(IV)x1, C(I)x1, G(V)x1, a(iv)x2, F(IV)x1, G(V)x1 </p>
+    <br>
+    
+    <button id = "Cmajor3"> <br> &nbsp &nbsp &nbsp C &nbsp &nbsp &nbsp<br> <br> I </button>
+   
+    <button id = "dminor3"> <br> &nbsp &nbsp &nbsp d &nbsp &nbsp &nbsp<br> <br> ii </button>
+    
+    <button id = "eminor3"> <br> &nbsp &nbsp &nbsp e &nbsp &nbsp &nbsp<br> <br> iii </button>
+   
+    <button id = "Fmajor3"> <br> &nbsp &nbsp &nbsp F &nbsp &nbsp &nbsp<br> <br> IV </button>
+    
+    <button id = "Gmajor3"> <br> &nbsp &nbsp &nbsp G &nbsp &nbsp &nbsp<br> <br> V </button>
+    
+    <button id = "aminor3"> <br> &nbsp &nbsp &nbsp a &nbsp &nbsp &nbsp<br> <br> vi </button>
+    
+    <button id = "bdiminish3"> <br> &nbsp &nbsp &nbsp b˚ &nbsp &nbsp &nbsp <br> <br> vii˚ </button>
+    
+    
+    <br><br><br><br><br><br>
+    
+    <p> You have now learned the basics content of music theory. There are many more details on this topic, but hope this website gives you a general idea about what music theory is and how it's being applied on reading and producing music.</p>
+    
+    
+    
+    
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    
+    <script>
+    
+    
+    var triadCount = 0;
+    
+        $("#triadChord").css("display", "none");
+        
+        $("#triadChordOpen").click(function(){
+            triadCount = triadCount + 1;
+            if (triadCount % 2 != 0 ) {
+                $("#triadChord").show("slow");
+            } else {
+                $("#triadChord").hide("slow");
+            }
+            
+        
+        })
+        
+        
+        
+    
+    
+        var twinkle = new Audio('https://codehs.com/uploads/fc1edf8f388166e56df3515700fbe3b4');
+    
+    
+        var F4Sound = new Audio('https://codehs.com/uploads/6e24f35d8b5d491a137c184c94c2747a');
+        
+        var A4Sound = new Audio('https://codehs.com/uploads/66e87085369b4842839918277a1a4259');
+        
+        var C5Sound = new Audio('https://codehs.com/uploads/1dafde282d58ff959c0f8f43bf4a87ff');
+        
+        
+        var bA4Sound = new Audio("https://codehs.com/uploads/c9db8584963fa6b8a85f1781908aa002");
+    
+        $("#F").css("display", "none");
+        $("#A").css("display", "none");
+         $("#C").css("display", "none");
+         
+         $("#F2").css("display", "none");
+        $("#bA").css("display", "none");
+         $("#C2").css("display", "none");
+         
+         
+         
+        $("#demonstration").click(function(){
+            $("#F").show("slow", function(){
+                
+                $("#F").animate({y: "+=150px"}, 2000, "linear", function(){
+                    F4Sound.play();
+                    $("#F4").css("fill", "rgb(53, 255, 96");
+                    $("#F").animate({y: "+=150px"}, 2000, "linear", function(){
+                        $("#F4").css("fill", "rgb(255, 255, 255)");
+                        $("#F").css("display", "none");
+                        $("#F").animate({y: "-=300px"}, 100, "linear");
+                    });
+                });
+                
+                
+               
+            });
+            
+             $("#A").show("slow", function(){
+                
+                $("#A").animate({y: "+=150px"}, 2000, "linear", function(){
+                    A4Sound.play();
+                    $("#A4").css("fill", "rgb(53, 255, 96");
+                    $("#A").animate({y: "+=150px"}, 2000, "linear", function() {
+                        $("#A4").css("fill", "rgb(255, 255, 255)");
+                        $("#A").css("display", "none");
+                        $("#A").animate({y: "-=300px"}, 100, "linear");
+                    })
+                });
+            });
+            
+            $("#C").show("slow", function(){
+                
+                $("#C").animate({y: "+=150px"}, 2000, "linear", function(){
+                    C5Sound.play();
+                    $("#C5").css("fill", "rgb(53, 255, 96");
+                    $("#C").animate({y: "+=150px"}, 2000, "linear", function() {
+                        $("#C5").css("fill", "rgb(255, 255, 255)");
+                        $("#C").css("display", "none");
+                        $("#C").animate({y: "-=300px"}, 100, "linear");
+                    
+                    })
+                });
+            });
+            
+            
+            
+        })
+        
+        $("#ex2").click(function(){
+            $("#F2").show("slow", function(){
+                
+                $("#F2").animate({y: "+=150px"}, 2000, "linear", function(){
+                    F4Sound.play();
+                    $("#F4sec").css("fill", "rgb(53, 255, 96");
+                    $("#F2").animate({y: "+=150px"}, 2000, "linear", function(){
+                        $("#F4sec").css("fill", "rgb(255, 255, 255)");
+                        $("#F2").css("display", "none");
+                        $("#F2").animate({y: "-=300px"}, 100, "linear");
+                    });
+                });
+            
+            });
+        
+            
+             $("#bA").show("slow", function(){
+                
+                $("#bA").animate({y: "+=150px"}, 2000, "linear", function(){
+                    bA4Sound.play();
+                    $("#bA4").css("fill", "rgb(53, 255, 96");
+                    $("#bA").animate({y: "+=150px"}, 2000, "linear", function() {
+                        $("#bA4").css("fill", "rgb(0, 0, 0)");
+                        $("#bA").css("display", "none");
+                        $("#bA").animate({y: "-=300px"}, 100, "linear");
+                    })
+                });
+            });
+            
+            $("#C2").show("slow", function(){
+                
+                $("#C2").animate({y: "+=150px"}, 2000, "linear", function(){
+                    C5Sound.play();
+                    $("#C5sec").css("fill", "rgb(53, 255, 96");
+                    $("#C2").animate({y: "+=150px"}, 2000, "linear", function() {
+                        $("#C5sec").css("fill", "rgb(255, 255, 255)");
+                        $("#C2").css("display", "none");
+                        $("#C2").animate({y: "-=300px"}, 100, "linear");
+                    
+                    })
+                });
+            });
+            
+            
+            
+        })
+        
+      
+    var Cmaj = new Audio('https://codehs.com/uploads/6f8f9a890bae19f1fb4458a40bff3876');
+      
+    var dmin = new Audio('https://codehs.com/uploads/468a45bd38d0fb5dcd0273f8ac5af346');
+       
+    var emin = new Audio('https://codehs.com/uploads/d62cf10f701d1e60e5f063c669dcafcb');
+     
+    var Fmaj = new Audio('https://codehs.com/uploads/de90b925abcd64e05c7c13bdfa436014');
+      
+    var Gmaj = new Audio('https://codehs.com/uploads/1f4d6ecc49d14ce05690cfd678a16095');
+       
+    var amin = new Audio('https://codehs.com/uploads/d4040ca8f0610427220dda8566c293f7');
+    
+    var bdim = new Audio('https://codehs.com/uploads/e0f2560fcfe8665cf8295ece832ee558');
+        
+    var silentNight = new Audio("https://codehs.com/uploads/054ed1502e7265287bbd10f936ddf8b8");
+    
+    var loveYourself = new Audio("https://codehs.com/uploads/9aa1909d0303eaaadb89cc70f60099b8");
+    
+    var loveStory = new Audio("https://codehs.com/uploads/220052aaf56a9cb092c8025c6bae5826");
+        
+        
+        document.getElementById("Cmajor1").addEventListener("click", (event) => {
+            Cmaj.play();
+        })
+        
+        
+        document.getElementById("dminor1").addEventListener("click", (event) => {
+            dmin.play();
+        })
+        
+        
+        document.getElementById("eminor1").addEventListener("click", (event) => {
+            emin.play();
+        })
+        
+        
+        document.getElementById("Fmajor1").addEventListener("click", (event) => {
+            Fmaj.play();
+        })
+        
+        document.getElementById("Gmajor1").addEventListener("click", (event) => {
+            Gmaj.play();
+        })
+        
+        
+        document.getElementById("aminor1").addEventListener("click", (event) => {
+            amin.play();
+        })
+        
+        
+        document.getElementById("bdiminish1").addEventListener("click", (event) => {
+            bdim.play();
+        })
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        document.getElementById("Cmajor2").addEventListener("click", (event) => {
+            Cmaj.play();
+        })
+        
+        
+        document.getElementById("dminor2").addEventListener("click", (event) => {
+            dmin.play();
+        })
+        
+        
+        document.getElementById("eminor2").addEventListener("click", (event) => {
+            emin.play();
+        })
+        
+        
+        document.getElementById("Fmajor2").addEventListener("click", (event) => {
+            Fmaj.play();
+        })
+        
+        document.getElementById("Gmajor2").addEventListener("click", (event) => {
+            Gmaj.play();
+        })
+        
+        
+        document.getElementById("aminor2").addEventListener("click", (event) => {
+            amin.play();
+        })
+        
+        
+        document.getElementById("bdiminish2").addEventListener("click", (event) => {
+            bdim.play();
+        })
+        
+        
+        
+        
+        
+        
+        document.getElementById("Cmajor3").addEventListener("click", (event) => {
+            Cmaj.play();
+        })
+        
+        
+        document.getElementById("dminor3").addEventListener("click", (event) => {
+            dmin.play();
+        })
+        
+        
+        document.getElementById("eminor3").addEventListener("click", (event) => {
+            emin.play();
+        })
+        
+        
+        document.getElementById("Fmajor3").addEventListener("click", (event) => {
+            Fmaj.play();
+        })
+        
+        document.getElementById("Gmajor3").addEventListener("click", (event) => {
+            Gmaj.play();
+        })
+        
+        
+        document.getElementById("aminor3").addEventListener("click", (event) => {
+            amin.play();
+        })
+        
+        
+        document.getElementById("bdiminish3").addEventListener("click", (event) => {
+            bdim.play();
+        })
+        
+        
+    </script>
+    
+    
+    
+</body>
+</html>

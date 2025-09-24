@@ -1,0 +1,252 @@
+<html>
+    <head>
+    <link rel="stylesheet" href="style.css">
+    
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+     
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+     
+     </head>
+    <body>
+        <nav class="navbar sticky-top navbar navbar-expand-lg navbar navbar-dark bg-dark">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">Music Theory Website</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Topics
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="noteLength.html">Note Length</a></li>
+                      <li><a class="dropdown-item" href="noteName.html">Note Name</a></li>
+                      <li><a class="dropdown-item" href="chord.html">Chord</a></li>
+                      <li><a class="dropdown-item" href="clickTest.html">Piano Tile</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav><br><br><br>
+
+          <h1> Piano key, Note Name, Pitch </h1>
+          <br>
+          <p> Music note is the fundamental element what forms majority of music. It creates melody, chords, songs, and so on. Hence, it's important to learn about music notes </p>
+          
+          
+          <svg width = "1500" height = "1100"> 
+
+            <rect id = "C4" x = "500" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "505" y = "800" font-size = "30" fill = "black"> C4</text>
+            <rect id = "D4" x = "550" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "555" y = "800" font-size = "30" fill = "black"> D4</text>
+            <rect id = "E4" x = "600" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "605" y = "800" font-size = "30" fill = "black"> E4</text>
+            <rect id = "F4" x = "650" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "655" y = "800" font-size = "30" fill = "black"> F4</text>
+            <rect id = "G4" x = "700" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "705" y = "800" font-size = "30" fill = "black"> G4</text>
+            <rect id = "A4" x = "750" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "755" y = "800" font-size = "30" fill = "black"> A4</text>
+            <rect id = "B4" x = "800" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "805" y = "800" font-size = "30" fill = "black"> B4</text>
+            <rect id = "C5" x = "850" y = "300" width="50" height="600" style="fill:rgb(255,255,255);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "855" y = "800" font-size = "30" fill = "black"> C5</text>
+
+
+
+            <rect id = "Db4" x = "535.5" y = "300" width="35" height="300" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "534" y = "400" font-size = "20" fill = "white"> C#4</text>
+            <text x = "534" y = "440" font-size = "20" fill = "white"> Db4</text>
+            <rect id = "Eb4" x = "585.5" y = "300" width="35" height="300" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+            <text x = "584" y = "400" font-size = "20" fill = "white"> D#4</text>
+            <text x = "584" y = "440" font-size = "20" fill = "white"> Eb4</text>
+    
+    
+    <rect id = "Gb4" x = "685.5" y = "300" width="35" height="300" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "684" y = "400" font-size = "20" fill = "white"> F#4</text>
+    <text x = "684" y = "440" font-size = "20" fill = "white"> Gb4</text>
+    <rect id = "Ab4" x = "735.5" y = "300" width="35" height="300" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "734" y = "400" font-size = "20" fill = "white"> G#4</text>
+    <text x = "734" y = "440" font-size = "20" fill = "white"> Ab4</text>
+    <rect id = "Bb4" x = "785.5" y = "300" width="35" height="300" style="fill:rgb(0, 0, 0);stroke-width:2;stroke:rgb(0,0,0)" />
+    <text x = "784" y = "400" font-size = "20" fill = "white"> A#4</text>
+    <text x = "784" y = "440" font-size = "20" fill = "white"> Bb4</text>
+
+
+          </svg>
+          
+          
+          
+          <p> We use flat(b) or sharp(#) to indicate the black notes. For example, F# or Gb is in between F and G </p>
+          
+          
+          <p> There are two exception. E & F and B & C. There are no black keys between them, so E sharp = F. Similarly, C flat is the same as B.</p>
+  
+          
+          <h1> Music Score</h1>
+          
+          <p> A music score displays the notes of a song. The typical one has five lines with spaces between. A note can be placed on the line or space. By moving the note from a space to the adjacent line or line to the adjacent space, the note on the white key shift up or down by one. </p>
+          <button id = "open" style = "margin-left: 180px"> Open image</button>
+          <br><br>
+          <img id = "musicScore" style = "margin-left: 180px" src = "https://codehs.com/uploads/e0debd34b98747ba9c336bbb35a3eeb3"> </img>
+          <br>
+          <p> You can add more lines if the notes are beyond the range of the 5 existing lines. Here are some examples:</p> 
+          <br>
+          
+          <button id = "extraLine"  style = "margin-left: 180px" > Open image </button>
+        
+          <br>
+          <img id = "extra" style = "margin-left:180px" src = "https://codehs.com/uploads/e42e6f0203cb95485b20a3de8f64625e"> </img>
+          <br><br>
+          
+          <h1> Clef </h1>
+          
+          <p> A clef change the range the notes will sound in the music score. The most typical clefs are the treble clef and the bass clef. The image below shows how clef change the playing range: </p>
+          
+          
+          
+          <p> As you can see, the music score's note will change when it has different music scores. For treble clef, the notes represented by the five lines, from the lowest to the highest, are E, G, B, D, F. For bass clef, they are G, B, D, F, A. The purpose of doing this is because each instrument has their own sounding range, some high and some low. To put majority of the notes within the five lines to make the notes easier to read, different clefs exist. </p>
+          
+          
+          <h1> Accidental</h1>
+          
+          <p> Accidental can affect the note temporarily. It is used to make a note sharp or flat. The symbol we use for a sharp note is "#," and the symbol we use for a flat note is "b." An example would be #C = C sharp. C and #C stays on the same line, but the latter is half step higher than the former. An example for flat would be bD = D flat. </h4>
+          
+          <p> There are a few rules about key signiture, please take a look:</p>
+          
+           <ul>
+              <li id = "rule1">The accidental's effect only lasts until the end of that bar.</li>
+              <li id = "rule2">Only the same note from the same octave in that bar will be affected. The same note from other octaves won't be affected.</li>
+              <li id = "rule3"> When a new accident is casted on the same note afterward, it replaces the previous accidental's effect and follows the same accidental rules.</li>
+          </ul>
+          
+          <h1> Key Signature</h1>
+          <p> It can be annoying to put an accidental beside that note every bar (The first rule says that the effect only last until that bar) if we want certain note to be sharp/flat throughout the whole song. This is where key signiture kicks in.</p>
+          
+          <p> Key Signature does the same thing with accidental where it makes the notes sharp/flat. However, it differs from accidental where the effect lasts for the whole song and applies for all the notes regardless of the octave they are in. The effect can be canceled only when an accidental is used or a new key signature is added to rewrite the effect.</p>
+          
+          <p> Let's see an example of how key signature works:</p>
+          <br>
+          <img id = "Bach" style = "height: 500px; width:800px; margin-left: 300px" src = "https://codehs.com/uploads/af0d5028a210a813223a73baf1df293d"> </img>
+          <p> The song above is Minuet in G major by J.S.Bach. Before the 3/4 time signature and after the treble clef, we see a # symbol on the highest line. This note from what we learned easier is F. This means that every F notes in this song, regardless of the octaves there are in, will sound as F sharp without accidental</p>
+          <br>
+          
+          <p> Being able to identify note name is important when trying to play or sing a song. It will also be important when learning other music theory concepts. </p>
+          
+          
+          
+  
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        
+        
+          
+          <script>
+          
+          var openCount = 0;
+          
+          var extraCount = 0;
+          
+          $("#extra").css("display", "none");
+          
+          $("#extraLine").click(function(){
+              extraCount = extraCount + 1;
+              if (extraCount % 2 != 0) {
+                  $("#extra").show("slow");
+              } else {
+                   $("#extra").hide("slow");
+              }
+              
+          })
+
+
+          var sounds = {
+    C3: new Audio("audio/C3.mp3"),
+    D3: new Audio("audio/D3.mp3"),
+    E3: new Audio("audio/E3.mp3"),
+    F3: new Audio("audio/F3.mp3"),
+    G3: new Audio("audio/G3.mp3"),
+    A3: new Audio("audio/A3.mp3"),
+    B3: new Audio("audio/B3.mp3"),
+    C4: new Audio("audio/C4.mp3"),
+    D4: new Audio("audio/D4.mp3"),
+    E4: new Audio("audio/E4.mp3"),
+    F4: new Audio("audio/F4.mp3"),
+    G4: new Audio("audio/G4.mp3"),
+    A4: new Audio("audio/A4.mp3"),
+    B4: new Audio("audio/B4.mp3"),
+    C5: new Audio("audio/C5.mp3"),
+    D5: new Audio("audio/D5.mp3"),
+    E5: new Audio("audio/E5.mp3"),
+    F5: new Audio("audio/F5.mp3"),
+    G5: new Audio("audio/G5.mp3"),
+    A5: new Audio("audio/A5.mp3"),
+    B5: new Audio("audio/B5.mp3"),
+    C6: new Audio("audio/C6.mp3"),
+
+    Db3: new Audio("audio/Db3.wav"),
+    Eb3: new Audio("audio/Eb3.wav"),
+    Gb3: new Audio("audio/Gb3.wav"),
+    Ab3: new Audio("audio/Ab3.wav"),
+    Bb3: new Audio("audio/Bb3.wav"),
+    
+    Db4: new Audio("audio/Db4.wav"),
+    Eb4: new Audio("audio/Eb4.wav"),
+    Gb4: new Audio("audio/Gb4.wav"),
+    Ab4: new Audio("audio/Ab4.wav"),
+    Bb4: new Audio("audio/Bb4.wav"),
+
+    Db5: new Audio("audio/Db5.wav"),
+    Eb5: new Audio("audio/Eb5.wav"),
+    Gb5: new Audio("audio/Gb5.wav"),
+    Ab5: new Audio("audio/Ab5.wav"),
+    Bb5: new Audio("audio/Bb5.wav"),
+    
+    
+  };
+          
+          
+              $("#musicScore").css("display", "none");
+              
+              $("#open").click(function() {
+                  openCount = openCount + 1;
+                  if (openCount % 2 != 0) {
+                       $("#musicScore").show("slow");
+                  } else {
+                      $("#musicScore").hide("slow");
+                  }
+                  
+              })
+              
+
+
+              $("rect").each(function() {
+    var original = $(this).css("fill");
+    var key = $(this).attr("id");
+
+    $(this)
+      .on("mouseover", function() {
+        $(this).css("fill", "rgb(53, 255, 96)");
+        
+      })
+      .on("click", function() {
+        if (sounds[key]) {
+          sounds[key].play();
+        }
+      })
+      .on("mouseout", function() {
+        $(this).css("fill", original);
+        
+      });
+  });
+              
+              
+          </script>
+    </body>
+</html>
